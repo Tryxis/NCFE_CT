@@ -42,7 +42,15 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Adapters\ArchivedDataServiceAdapter.cs" />
+    <Compile Include="Adapters\FailoverLearnerDataAccessAdapter.cs" />
+    <Compile Include="Adapters\LearnerDataAccessAdapter.cs" />
     <Compile Include="Data\FailoverRepository.cs" />
+    <Compile Include="Interfaces\IArchivedDataService.cs" />
+    <Compile Include="Interfaces\IFailoverPolicy.cs" />
+    <Compile Include="Interfaces\IFailoverRepository.cs" />
+    <Compile Include="Interfaces\IFailoverSettings.cs" />
+    <Compile Include="Interfaces\ILearnerDataAccess.cs" />
     <Compile Include="FailoverLearnerDataAccess.cs" />
     <Compile Include="LearnerDataAccess.cs" />
     <Compile Include="Models\FailoverEntry.cs" />

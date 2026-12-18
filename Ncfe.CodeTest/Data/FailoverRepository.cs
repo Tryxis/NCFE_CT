@@ -1,9 +1,10 @@
 using System.Collections.Generic;
+using Ncfe.CodeTest.Interfaces;
 using Ncfe.CodeTest.Models;
 
 namespace Ncfe.CodeTest.DataAccess
 {
-    public class FailoverRepository
+    public class FailoverRepository : IFailoverRepository
     {
         public List<FailoverEntry> GetFailOverEntries()
         {
