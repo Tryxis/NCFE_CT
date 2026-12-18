@@ -1,6 +1,8 @@
 using System;
+using System.Collections.Generic;
 using System.Linq;
 using Ncfe.CodeTest.Interfaces;
+using Ncfe.CodeTest.Models;
 
 namespace Ncfe.CodeTest.Services
 {
@@ -24,7 +26,7 @@ namespace Ncfe.CodeTest.Services
 
         public bool IsFailoverActive()
         {
-            var failoverEntries = _failoverRepository.GetFailOverEntries();
+            var failoverEntries = _failoverRepository.GetFailOverEntries() ?? new List<FailoverEntry>();
             var now = _getCurrentTime();
             var windowStart = now.ToUniversalTime() - _settings.FailedRequestWindow;
             var failedRequests = failoverEntries.Count(entry =>
