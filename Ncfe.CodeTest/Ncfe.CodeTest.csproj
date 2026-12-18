@@ -42,7 +42,7 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="DataAccess\FailoverRepository.cs" />
+    <Compile Include="Data\FailoverRepository.cs" />
     <Compile Include="FailoverLearnerDataAccess.cs" />
     <Compile Include="LearnerDataAccess.cs" />
     <Compile Include="Models\FailoverEntry.cs" />
