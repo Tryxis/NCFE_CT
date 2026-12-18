@@ -57,8 +57,19 @@ namespace Ncfe.CodeTest.Services
                 throw new InvalidOperationException("The learner data store returned no response.");
             }
 
-            return response.IsArchived
-                ? _archive.GetArchivedLearner(learnerId): response.Learner;
+            if (response.IsArchived)
+            {
+                return _archive.GetArchivedLearner(learnerId);
+            }
+
+            // Unclear if a missing learner means "not found" or something went wrong.
+            // Throwing for now so a null doesn't sneak back to the caller.
+            if (response.Learner == null)
+            {
+                throw new InvalidOperationException("The learner data store returned a response with no learner.");
+            }
+
+            return response.Learner;
         }
     }
 }
