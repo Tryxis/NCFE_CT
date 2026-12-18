@@ -10,10 +10,12 @@ namespace Ncfe.CodeTest.Services
         private readonly IFailoverSettings _settings;
         private readonly Func<DateTime> _getCurrentTime;
 
-        public FailoverPolicy(
+        public FailoverPolicy
+        (
             IFailoverRepository failoverRepository,
             IFailoverSettings settings,
-            Func<DateTime> getCurrentTime)
+            Func<DateTime> getCurrentTime
+        )
         {
             _failoverRepository = failoverRepository;
             _settings = settings;
