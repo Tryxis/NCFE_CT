@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using Ncfe.CodeTest.Interfaces;
 using Ncfe.CodeTest.Models;
 
-namespace Ncfe.CodeTest.DataAccess
+namespace Ncfe.CodeTest.Data
 {
     public class FailoverRepository : IFailoverRepository
     {
