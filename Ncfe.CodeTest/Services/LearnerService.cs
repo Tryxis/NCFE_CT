@@ -4,8 +4,10 @@ using System.Configuration;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using Ncfe.CodeTest;
+using Ncfe.CodeTest.DataAccess;
 
-namespace Ncfe.CodeTest
+namespace Ncfe.CodeTest.Services
 {
     public class LearnerService
     {

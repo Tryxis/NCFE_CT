@@ -42,14 +42,14 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="ArchivedDataService.cs" />
-    <Compile Include="FailoverEntry.cs" />
+    <Compile Include="DataAccess\FailoverRepository.cs" />
     <Compile Include="FailoverLearnerDataAccess.cs" />
-    <Compile Include="FailoverRepository.cs" />
-    <Compile Include="Learner.cs" />
     <Compile Include="LearnerDataAccess.cs" />
-    <Compile Include="LearnerResponse.cs" />
-    <Compile Include="LearnerService.cs" />
+    <Compile Include="Models\FailoverEntry.cs" />
+    <Compile Include="Models\Learner.cs" />
+    <Compile Include="Models\LearnerResponse.cs" />
+    <Compile Include="Services\LearnerService.cs" />
+    <Compile Include="ArchivedDataService.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />

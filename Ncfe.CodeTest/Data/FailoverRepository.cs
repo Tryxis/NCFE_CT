@@ -1,6 +1,7 @@
-﻿using System.Collections.Generic;
+using System.Collections.Generic;
+using Ncfe.CodeTest.Models;
 
-namespace Ncfe.CodeTest
+namespace Ncfe.CodeTest.DataAccess
 {
     public class FailoverRepository
     {
