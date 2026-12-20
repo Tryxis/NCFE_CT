@@ -1,6 +1,6 @@
 using System;
 using Ncfe.CodeTest.Adapters;
-using Ncfe.CodeTest.DataAccess;
+using Ncfe.CodeTest.Data;
 using Ncfe.CodeTest.Interfaces;
 
 namespace Ncfe.CodeTest.Services
